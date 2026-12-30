@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Yuvaraj Raghavan — building practical AI systems</title>
+<desc id="desc">A dark navy developer portfolio banner with teal accents and a geometric network illustration.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0B1220"/><stop offset="0.62" stop-color="#11253C"/><stop offset="1" stop-color="#073B42"/></linearGradient>
+  <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#50C7E9"/><stop offset="1" stop-color="#83E6C2"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#48D9CC" stop-opacity=".20"/><stop offset="1" stop-color="#48D9CC" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#8FCFDF" opacity=".1"/></pattern>
+</defs>
+<rect width="1200" height="330" rx="25" fill="url(#bg)"/>
+<rect width="1200" height="330" rx="25" fill="url(#dots)"/>
+<ellipse cx="1030" cy="145" rx="265" ry="210" fill="url(#glow)"/>
+<g fill="none" stroke="#50C7E9" stroke-width="1.7" opacity=".28">
+  <path d="M797 38 L910 75 L1042 47 L1123 116 L1064 232 L928 279 L807 225 L893 155 Z"/>
+  <path d="M910 75 L893 155 L1042 47 M893 155 L1064 232 M1123 116 L893 155 M928 279 L893 155 M807 225 L910 75 M1042 47 L1064 232"/>
+  <circle cx="1008" cy="163" r="92"/><circle cx="1008" cy="163" r="121" stroke-dasharray="6 9"/>
+</g>
+<g fill="#93F1D2"><circle cx="797" cy="38" r="5"/><circle cx="910" cy="75" r="6"/><circle cx="1042" cy="47" r="5"/><circle cx="1123" cy="116" r="5"/><circle cx="1064" cy="232" r="6"/><circle cx="928" cy="279" r="5"/><circle cx="807" cy="225" r="5"/><circle cx="893" cy="155" r="7"/></g>
+<g transform="translate(1008 163)">
+  <rect x="-64" y="-64" width="128" height="128" rx="23" fill="#0E2332" stroke="#72DECC" stroke-width="2"/>
+  <path d="M-40 -27 L-16 4 L8 -27 M-16 4 V32 M1 32 V-27 H26 Q44 -27 44 -9 Q44 7 26 7 H1 M22 7 L45 32" stroke="url(#accent)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+  <rect x="62" y="49" width="300" height="31" rx="15.5" fill="#16354A" stroke="#387B8A" stroke-width="1"/>
+  <circle cx="79" cy="64.5" r="4" fill="#83E6C2"/>
+  <text x="92" y="70" font-size="15" letter-spacing="1.5" font-weight="700" fill="#9DEBDD">AI / ML • SOFTWARE BUILDER</text>
+  <text x="60" y="143" font-size="60" letter-spacing="-1.8" font-weight="700" fill="#F4FAFF">Yuvaraj Raghavan</text>
+  <text x="64" y="187" font-size="27" font-weight="600" fill="#A9C6D9">M.Sc. Artificial Intelligence &amp; Machine Learning</text>
+  <text x="64" y="219" font-size="21" fill="#89A8BD">VIT Vellore  ·  Class of 2027</text>
+  <rect x="64" y="247" width="56" height="4" rx="2" fill="url(#accent)"/>
+  <text x="64" y="282" font-size="23" font-weight="600" fill="#F4FAFF">Build with purpose. Evaluate with evidence.</text>
+</g>
+</svg>
