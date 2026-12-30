@@ -10,7 +10,7 @@
 
 ## About me
 
-I'm Yuvaraj, an AI & ML postgraduate student who enjoys turning ideas into working software. I build practical applications across **generative AI, applied machine learning, data analytics and secure mobile systems**. My focus is not just making a demo look good, but understanding how it works, testing its limitations and learning from the results.
+I'm Yuvaraj, an M.Sc. AI & ML student at VIT. I enjoy building and testing practical software, especially AI applications, data projects and Android tools. I'm learning how to turn a prototype into something reliable enough for other people to use.
 
 - **Currently exploring:** LLM applications, agentic workflows, RAG, model evaluation and reliable backend systems.
 - **Open to:** AI/ML, GenAI, data science and software engineering internships and graduate opportunities.
@@ -51,6 +51,12 @@ I'm Yuvaraj, an AI & ML postgraduate student who enjoys turning ideas into worki
 | **Frontend & mobile** | TypeScript, JavaScript, React, HTML/CSS, Android, Java |
 | **Engineering workflow** | Git, GitHub, Linux/WSL, Docker basics, API testing, reproducible experiments |
 
+## Try a project
+
+If you're exploring machine learning, start with [Energy Market Intelligence](https://github.com/YuvarajRaghavann/energy-market-intelligence#run-locally): it includes public data, model comparison, chronological validation and a local dashboard. Technical feedback on reproducibility is welcome through its issue tracker.
+
+For Android and security research, see [BlueGuardian's getting-started guide](https://github.com/YuvarajRaghavann/BlueGuardian-AI/blob/main/docs/guide/GETTING_STARTED.md). It is a dissertation prototype, and native features require an Android build.
+
 ## Other builds & experiments
 
 - [CUDA Ray Tracer — fork & extension](https://github.com/YuvarajRaghavann/RayTracer-Cuda): explored GPU rendering, an HTTP API and a web interface; live CUDA execution remains unverified.
@@ -60,6 +66,5 @@ I'm Yuvaraj, an AI & ML postgraduate student who enjoys turning ideas into worki
 ---
 
 <div align="center">
-<b>Growth takes time. Consistency makes it real.</b><br/>
-<sub>Always curious, always building, always learning.</sub>
+<sub>Interested in AI/ML internships, research collaborations and practical engineering feedback.</sub>
 </div>
